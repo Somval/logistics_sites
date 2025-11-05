@@ -14,24 +14,15 @@
     <link href="assets/css/plugins.css" rel="stylesheet" type="text/css" >
     <link href="assets/css/swiper.css" rel="stylesheet" type="text/css" >
     <link href="assets/css/swiper-custom-1.css" rel="stylesheet" type="text/css" >
-    <link href="assets/css/style.css" rel="stylesheet" type="text/css" >
+    <link rel="stylesheet" href="assets/css/style.css">
     <link href="assets/css/coloring.css" rel="stylesheet" type="text/css" >
     <!-- color scheme -->
     <link id="colors" href="assets/css/colors/scheme-01.css" rel="stylesheet" type="text/css" >
     <link rel="stylesheet" href="assets/fonts/css/all.min.css">
 
 </head>
-<script type="text/javascript">
-  function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-      pageLanguage: 'en',
-      includedLanguages: '',
-      layout: google.translate.TranslateElement.InlineLayout.SIMPLE
-    }, 'google_translate_element');
-  }
-</script>
 
-<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<!-- <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script> -->
 <body>
     <div id="wrapper">
         <a href="#" id="back-to-top"></a>
@@ -65,9 +56,12 @@
                                     </li>
                                     <li><a class="menu-item" href="services.php">Services</a>
                                         <ul>
-                                            <li><a href="services.html">Air freight</a></li>
-                                            <li><a href="services-2.html">Rail Freight</a></li>
-                                            <li><a href="service-single.html">Ship Freight</a></li>
+                                            <li><a href="">Trucking</a></li>
+                                            <li><a href="">Air Freight</a></li>
+                                            <li><a href="">Ship Freight</a></li>
+                                            <li><a href="">Rail Freight</a></li>
+                                            <li><a href="">Warehousing</a></li>
+                                            <li><a href="">Customs Brokerage</a></li>
                                         </ul>
                                     </li>
                                     <li><a class="menu-item" href="about.php">About</a>

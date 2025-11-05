@@ -40,15 +40,15 @@
 				//checking if the values were saved sucessfully
 				if ($result) {
 					$success = "Sucessful";
-					header("location: adminlogin.php?success=".$success);
+					header("location: ../admin/adminlogin.php?success=".$success);
 				}else{
 					$failed = "Error Registering Your Details";
-					header("location: adminregister.php?error=".$failed);
+					header("location: ../admin/adminregister.php?error=".$failed);
 					}
 			}
 			
 		}else{
-			header("location: adminregister.php?error=".join($error, urlencode('<br>')));
+			header("location: ../admin/adminregister.php?error=".join($error, urlencode('<br>')));
 		}
 	}
 

@@ -17,10 +17,10 @@
 				header("location: ../admin/newpass.php?success=".$success.'&email='.$email);
 			}else{
 				$failed = "Email does not exist";
-				header("location: ../public/login.php?failed=".$failed);
+				header("location: ../admin/adminlogin.php?failed=".$failed);
 			}
 		}else{
-			header("location: ../public/login.php?error=".join($error, urlencode("<br>")));
+			header("location: ../admin/adminlogin.php?error=".join($error, urlencode("<br>")));
 		}
 	}
 

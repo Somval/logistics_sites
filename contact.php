@@ -4,7 +4,7 @@
 
             <div id="top"></div>
             <!-- <img src="./images/tit5.jpg" alt=""> -->
-            <section id="subheader" class="text-light sm-mt-90 relative rounded-1 overflow-hidden m-3" data-bgimage="url(./images/tit6.jpg) center">
+            <section id="subheader" class="text-light sm-mt-90 relative rounded-1 overflow-hidden m-3" data-bgimage="url(assets/images/tit6.jpg) center">
                 <div class="container relative z-2">
                     <div class="row gy-4 gx-5 align-items-center">
                         <div class="col-lg-12">
@@ -34,7 +34,7 @@
                         <div class="row">
                             <div class="col-lg-12">
                                 <div class="relative mb-4">
-                                    <i class="abs fs-28 p-3 bg-color text-light rounded-1 icofont-location-pin"></i>
+                                    <i class="abs fs-28 p-3 bg-color text-light rounded-1 fa-solid fa-location"></i>
                                     <div class="ms-80px">
                                         <h4 class="mb-0">Office Location</h4>
                                         100 S Main St, New York, NY
@@ -42,7 +42,7 @@
                                 </div>
 
                                 <div class="relative mb-4">
-                                    <i class="abs fs-28 p-3 bg-color text-light rounded-1 icofont-envelope"></i>
+                                    <i class="abs fs-28 p-3 bg-color text-light rounded-1 fa-solid fa-envelope"></i>
                                     <div class="ms-80px">
                                         <h4 class="mb-0">Send a Message</h4>
                                         contact@uhome-property.com
@@ -50,7 +50,7 @@
                                 </div>
 
                                 <div class="relative mb-4">
-                                    <i class="abs fs-28 p-3 bg-color text-light rounded-1 icofont-phone"></i>
+                                    <i class="abs fs-28 p-3 bg-color text-light rounded-1 fa-solid fa-phone"></i>
                                     <div class="ms-80px">
                                         <h4 class="mb-0">Call Us Directly</h4>
                                         (123) 202-9296
@@ -371,7 +371,7 @@
                             <h3 class="mb-0 fs-32 split">Ready to Ship Your Cargo Worldwide?</h3>
                         </div>
                         <div class="col-lg-3 text-lg-end">
-                            <a class="btn-main fx-slide btn-line wow fadeInRight" data-wow-delay=".2s" href="booking.html"><span>Book Shipment</span></a>
+                            <a class="btn-main fx-slide btn-line wow fadeInRight" data-wow-delay=".2s" href="book_delivery.php"><span>Book Shipment</span></a>
                         </div>
                     </div>
                 </div>

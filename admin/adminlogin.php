@@ -115,7 +115,7 @@
 
 <body>
     <div class="register-container">
-        <form action=" adminloginsub.php" method="POST" class="registration-form">
+        <form action="../include/adminloginsub.php" method="POST" class="registration-form">
             <h1>Login</h2>
                 <!-- Email field -->
                 <div class="input-group">

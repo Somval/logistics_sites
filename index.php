@@ -1,4 +1,21 @@
 <?php include('includes/header.php'); ?>
+<style>
+    .login-link {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.login-link a {
+  color: #DF1411;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+</style>
        <!-- content begin -->
         <div class="no-bottom no-top" id="content">
 
@@ -21,7 +38,7 @@
 
                                                     <p class="col-lg-8 mb-4 animated anim-order-2">We provide professional trucking cargo services designed to move goods safely, on time, and with complete efficiency across cities and regions, supporting your business growth.</p>
 
-                                                    <a class="btn-main fx-slide animated anim-order-3" href="#"><span>Book Shipment</span></a>
+                                                    <a class="btn-main fx-slide animated anim-order-3" href="book_delivery.php"><span>Book Shipment</span></a>
                                                 </div>
                                             </div>
                                         </div>
@@ -45,7 +62,7 @@
 
                                                     <p class="col-lg-8 mb-4 animated anim-order-2">Our truck freight network ensures dependable delivery with flexible options, modern fleets, and expert drivers to keep your cargo moving without delays or extra costs.</p>
 
-                                                    <a class="btn-main fx-slide animated anim-order-3" href="#"><span>Book Shipment</span></a>
+                                                    <a class="btn-main fx-slide animated anim-order-3" href="book_delivery.php"><span>Book Shipment</span></a>
                                                 </div>
                                             </div>
                                         </div>
@@ -68,7 +85,7 @@
 
                                                     <p class="col-lg-8 mb-4 animated anim-order-2">Our truck freight network ensures dependable delivery with flexible options, modern fleets, and expert drivers to keep your cargo moving without delays or extra costs.</p>
 
-                                                    <a class="btn-main fx-slide animated anim-order-3" href="#"><span>Book Shipment</span></a>
+                                                    <a class="btn-main fx-slide animated anim-order-3" href="book_delivery.php"><span>Book Shipment</span></a>
                                                 </div>
                                             </div>
                                         </div>
@@ -112,6 +129,8 @@
                                 <p class="mb-0 wow fadeInUp" data-wow-delay=".6s">
                                     Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatem eius eos tenetur dicta sint incidunt quod temporibus aut dignissimos consequatur, earum quam impedit laboriosam ipsum esse eligendi vitae dolor suscipit?Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi ipsam velit dolor rem soluta doloribus tenetur nemo laboriosam, delectus odit culpa omnis debitis odio voluptatum non ea facilis nesciunt ducimus. Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio placeat eveniet molestias quia ipsam! Magnam ab, voluptates tempora laborum possimus odio? Consequuntur rerum, ab consectetur ipsam omnis optio quidem voluptate?
                                 </p>
+                                <p class="login-link"><a href="about.php">Learn More About Us?</a></p>
+
                             </div>
                         </div>
                 </div>
@@ -304,7 +323,7 @@
                         </div>
                     </div>
                     <div id='submit' class="mt-3" style="text-align: center;">
-                        <a href="" class="btn-main">View All Services</a>
+                        <a href="services.php" class="btn-main">View All Services</a>
                            
                     </div>
 
@@ -323,12 +342,12 @@
                                         <h4 class="fs-36 mb-0 lh-1">20</h4>
                                         <span>Jun</span>
                                     </div>
-                                    <a href="blog-single.html">
+                                    <a href="blog.php">
                                         <img alt="" src="assets/images/blog1" class="hover-scale-1-1">
                                     </a>
                                 </div>
                                 <div class="pt-2 h-100">
-                                    <h4><a class="text-dark" href="blog-single.html">The Basics of Cargo Logistics</a></h4>
+                                    <h4><a class="text-dark" href="blog.php">The Basics of Cargo Logistics</a></h4>
                                     <p class="mb-3">Discover how freight forwarding works and the fundamentals behind moving goods safely across land, sea, and air routes worldwide...</p>
                                 </div>
                             </div>
@@ -341,12 +360,12 @@
                                         <h4 class="fs-36 mb-0 lh-1">20</h4>
                                         <span>Jun</span>
                                     </div>
-                                    <a href="blog-single.html">
+                                    <a href="blog.php">
                                         <img alt="" src="assets/images/blog2" class="hover-scale-1-1">
                                     </a>
                                 </div>
                                 <div class="pt-2 h-100">
-                                    <h4><a class="text-dark" href="blog-single.html">Benefits of Modern Freight in 2025</a></h4>
+                                    <h4><a class="text-dark" href="blog.php">Benefits of Modern Freight in 2025</a></h4>
                                     <p class="mb-3">Learn why more businesses are turning to smart logistics to cut costs, speed up delivery times, and stay competitive in today’s economy...</p>
                                 </div>
                             </div>
@@ -359,18 +378,18 @@
                                         <h4 class="fs-36 mb-0 lh-1">20</h4>
                                         <span>Jun</span>
                                     </div>
-                                    <a href="blog-single.html">
+                                    <a href="blog.php">
                                         <img alt="" src="assets/images/bbb" class="hover-scale-1-1">
                                     </a>
                                 </div>
                                 <div class="pt-2 h-100">
-                                    <h4><a class="text-dark" href="blog-single.html">Common Myths About Shipping</a></h4>
+                                    <h4><a class="text-dark" href="blog.php">Common Myths About Shipping</a></h4>
                                     <p class="mb-3">Uncover the truth behind popular misconceptions in logistics, from customs delays to shipping costs and cargo insurance coverage...</p>
                                 </div>
                             </div>
                         </div>
                          <div id='submit' class="mt-3" style="text-align: center;">
-                            <a href="" class="btn-main">View All Articles</a>
+                            <a href="blog.php" class="btn-main">View All Articles</a>
                         </div>
 
 
@@ -536,7 +555,7 @@
                             <h3 class="mb-0 fs-32 split">Ready to Ship Your Cargo Worldwide?</h3>
                         </div>
                         <div class="col-lg-3 text-lg-end">
-                            <a class="btn-main fx-slide btn-line wow fadeInRight" data-wow-delay=".2s" href="booking.html"><span>Book Shipment</span></a>
+                            <a class="btn-main fx-slide btn-line wow fadeInRight" data-wow-delay=".2s" href="book_delivery.php"><span>Book Shipment</span></a>
                         </div>
                     </div>
                 </div>

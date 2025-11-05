@@ -24,7 +24,8 @@
                 <div class="container">
                     <div class="row g-4 justify-content-center">
                         <div class="col-lg-8">
-                            <form method="POST" name="logisticsBookingForm" id="booking_form" class="booking_form position-relative z1000" action="process_booking.php" >
+                            <form method="POST" name="logisticsBookingForm" id="booking_form" class="booking_form position-relative z1000" action="./include/process_booking.php" >
+                                <img src="./include/success.php" alt="">
                                 <div class="row g-4 gy-2">
 
                                     <!-- Shipper Information -->
@@ -46,7 +47,7 @@
                                     </div>
                                     <div class="col-md-6">
                                         <h5>Address</h5>
-                                        <input type="text" name="address" id="shipper_address" class="form-control" placeholder="Shipper Address">
+                                        <input type="text" name="shipper_address" id="shipper_address" class="form-control" placeholder="Shipper Address">
                                     </div>
 
                                     <div class="spacer-single"></div>
@@ -196,32 +197,7 @@
 
                                     <!-- <div class="spacer-single"></div> -->
 
-                                    <!-- Payment -->
-                                     <div class="col-md-12 mt-3">
-                                        <h3>Payment</h3>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <h5>Payment Method</h5>
-                                        <select name="payment_method" id="payment_method" class="form-control">
-                                            <option value="Credit Card">Credit Card</option>
-                                            <option value="Bank Transfer">Bank Transfer</option>
-                                            <option value="Cash on Delivery">Cash on Delivery</option>
-                                            <option value="Corporate Account">Corporate Account</option>
-                                        </select>
-                                    </div>
-                                    <!-- <div class="col-md-6">
-                                        <h5>Billing Address</h5>
-                                        <input type="text" name="billing_address" id="billing_address" class="form-control" placeholder="Billing Address">
-                                    </div> -->
-                                    <div class="col-md-6">
-                                        <h5>Payment Status</h5>
-                                        <select name="payment_status" id="payment_status" class="form-control">
-                                            <option value="Credit Card">Pending</option>
-                                            <option value="Bank Transfer">Completed</option>
-                                            
-                                        </select>
-                                    </div>
-
+                                    
                                     <!-- Confirmation -->
                                     <div class="col-md-12 mt-3">
                                         <h5>Special Requirements</h5>

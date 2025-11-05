@@ -4,7 +4,7 @@
 
             <div id="top"></div>
            
-            <section id="subheader" class="text-light sm-mt-90 relative rounded-1 overflow-hidden m-3" data-bgimage="url(./images/tit3.jpg) center">
+            <section id="subheader" class="text-light sm-mt-90 relative rounded-1 overflow-hidden m-3" data-bgimage="url(assets/images/tit3.jpg) center">
                 <div class="container relative z-2">
                     <div class="row gy-4 gx-5 align-items-center">
                         <div class="col-lg-12">
@@ -25,13 +25,13 @@
 
                     <div class="row g-2">
                         <div class="col-lg-6">
-                            <a href="service-single.html" class="hover overflow-hidden bg-dark text-light d-block wow fadeInRight" data-wow-delay=".0s">
+                            <a href="services.php" class="hover overflow-hidden bg-dark text-light d-block wow fadeInRight" data-wow-delay=".0s">
                                 <div class="row g-0 align-items-end">
                                     <div class="col-md-6">
                                         <div class="relative overflow-hidden ">
                                             <h3 class="abs text-white fs-32 lh-1 p-4 top-0 start-0 z-3">01</h3>
                                             <div class="sw-overlay z-2 op-2"></div>
-                                            <img src="images/s1" class="w-100 hover-scale-1-2" alt="">
+                                            <img src="assets/images/s1" class="w-100 hover-scale-1-2" alt="">
                                         </div>
                                     </div>
                                     <div class="col-md-6">
@@ -51,7 +51,7 @@
                                         <div class="relative overflow-hidden ">
                                             <h3 class="abs text-white fs-32 lh-1 p-4 top-0 start-0 z-3">02</h3>
                                             <div class="sw-overlay z-2 op-2"></div>
-                                            <img src="images/s2" class="w-100 hover-scale-1-2" alt="">
+                                            <img src="assets/images/s2" class="w-100 hover-scale-1-2" alt="">
                                         </div>
                                     </div>
                                     <div class="col-md-6">
@@ -77,7 +77,7 @@
                                         <div class="relative overflow-hidden ">
                                             <h3 class="abs text-white fs-32 lh-1 p-4 top-0 start-0 z-3">03</h3>
                                             <div class="sw-overlay z-2 op-2"></div>
-                                            <img src="images/s3" class="w-100 hover-scale-1-2" alt="">
+                                            <img src="assets/images/s3" class="w-100 hover-scale-1-2" alt="">
                                         </div>
                                     </div>
                                 </div>
@@ -97,7 +97,7 @@
                                         <div class="relative overflow-hidden ">
                                             <h3 class="abs text-white fs-32 lh-1 p-4 top-0 start-0 z-3">04</h3>
                                             <div class="sw-overlay z-2 op-2"></div>
-                                            <img src="images/s4" class="w-100 hover-scale-1-2" alt="">
+                                            <img src="assets/images/s4" class="w-100 hover-scale-1-2" alt="">
                                         </div>
                                     </div>
                                 </div>
@@ -111,7 +111,7 @@
                                         <div class="relative overflow-hidden ">
                                             <h3 class="abs text-white fs-32 lh-1 p-4 top-0 start-0 z-3">05</h3>
                                             <div class="sw-overlay z-2 op-2"></div>
-                                            <img src="images/s5" class="w-100 hover-scale-1-2" alt="">
+                                            <img src="assets/images/s5" class="w-100 hover-scale-1-2" alt="">
                                         </div>
                                     </div>
                                     <div class="col-md-6">
@@ -131,7 +131,7 @@
                                         <div class="relative overflow-hidden ">
                                             <h3 class="abs text-white fs-32 lh-1 p-4 top-0 start-0 z-3">06</h3>
                                             <div class="sw-overlay z-2 op-2"></div>
-                                            <img src="images/s6" class="w-100 hover-scale-1-2" alt="">
+                                            <img src="assets/images/s6" class="w-100 hover-scale-1-2" alt="">
                                         </div>
                                     </div>
                                     <div class="col-md-6">
@@ -157,7 +157,7 @@
                                         <div class="relative overflow-hidden ">
                                             <h3 class="abs text-white fs-32 lh-1 p-4 top-0 start-0 z-3">07</h3>
                                             <div class="sw-overlay z-2 op-2"></div>
-                                            <img src="images/s8" class="w-100 hover-scale-1-2" alt="">
+                                            <img src="assets/images/s8" class="w-100 hover-scale-1-2" alt="">
                                         </div>
                                     </div>
                                 </div>
@@ -177,7 +177,7 @@
                                         <div class="relative overflow-hidden ">
                                             <h3 class="abs text-white fs-32 lh-1 p-4 top-0 start-0 z-3">08</h3>
                                             <div class="sw-overlay z-2 op-2"></div>
-                                            <img src="images/s9" class="w-100 hover-scale-1-2" alt="">
+                                            <img src="assets/images/s9" class="w-100 hover-scale-1-2" alt="">
                                         </div>
                                     </div>
                                 </div>
@@ -197,7 +197,7 @@
                             <h3 class="mb-0 fs-32 split">Ready to Ship Your Cargo Worldwide?</h3>
                         </div>
                         <div class="col-lg-3 text-lg-end">
-                            <a class="btn-main fx-slide btn-line wow fadeInRight" data-wow-delay=".2s" href="booking.html"><span>Book Shipment</span></a>
+                            <a class="btn-main fx-slide btn-line wow fadeInRight" data-wow-delay=".2s" href="book_delivery.php"><span>Book Shipment</span></a>
                         </div>
                     </div>
                 </div>

@@ -107,7 +107,7 @@ button:hover {
     padding: 25px;
   }
 
-  .register-form h2 {
+  .register-form h2 { 
     font-size: 20px;
   }
 }
@@ -116,7 +116,7 @@ button:hover {
 <body>
      <div class="register-container">
         
-        <form action="adminsub.php"  method="POST" class="registration-form">
+        <form action="../include/adminsub.php"  method="POST" class="registration-form">
             <h2>Admin Registration</h2>
 
             <div class="input-group">

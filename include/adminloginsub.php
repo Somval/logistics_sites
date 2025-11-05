@@ -31,7 +31,7 @@
 					$_SESSION['adminid'] = $row['id'];
 
 					if (isset($_SESSION['adminemail'])) {
-						header('location: admindashboard.php');
+						header('location: ../admin/adminindex.php');
 					}else{
 						$errors = "email or password is empty";
 						header('location: ../admin/adminlogin.php?error='.$errors);
@@ -44,7 +44,7 @@
 				return false;
 			}
 		}else{
-			header('location: ../admin/adminlogin.php?error='.join($error, urlencode('<br>')));
+			header('location: ../admin/adminindex.php?error='.join($error, urlencode('<br>')));
 		}
 	}
 

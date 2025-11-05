@@ -116,48 +116,7 @@
                 </div>
             </section>
 
-            <!-- <section>
-                <div class="container relative z-1">
-                    <div class="row g-4 gx-5">
-                        <div class="col-lg-6">
-                            <div class="relative">
-                                <div class="abs bottom-0 end-0 m-5">
-                                    <div class="p-4 mb-4 bg-color text-light rounded-1 text-center wow fadeInUp" data-wow-delay=".0s">
-                                        <h1 class="fs-84 mb-1">15</h1>
-                                        <div class="fs-16 lh-1-5">Years of Excellence</div>
-                                    </div>
-                                </div>
-                                <img src="images/misc/s3.webp" class="w-100 rounded-1" alt="">
-                            </div>
-                        </div>
-
-                        <div class="col-lg-6">
-                            <div class="h-100 relative">
-
-                                <div class="subtitle id-color wow fadeInUp" data-wow-delay=".2s">Your Trusted Shipping Partner</div>
-                                <h1 class="split" data-wow-delay=".4s">Expert Ship Freight Services, Deliver Worldwide with Ease</h1>
-
-                                <div class="abs ol-lg-12 pos-sm-relative bottom-0">
-                                    <div class="d-flex align-items-center justify-content-between border-bottom pb-4 mb-4 c wow fadeInUp" data-wow-delay=".9s">
-                                        <a class="btn-main me-5 wow fadeInUp" data-wow-delay=".6s" href="booking.html">Get Started Now</a>
-                                        <div class="d-flex align-items-center">
-                                            <div class="me-4">
-                                                <img src="images/testimonial/1.webp" class="w-50px circle ms-min-10" alt="">
-                                                <img src="images/testimonial/2.webp" class="w-50px circle ms-min-10" alt="">
-                                                <img src="images/testimonial/3.webp" class="w-50px circle ms-min-10" alt="">
-                                            </div>
-
-                                            <div class="fw-600 fs-14 lh-1-5"><span class="fs-16 fw-bold text-dark">23k</span><br>successful shipments</div>
-                                        </div>                                
-                                    </div>
-                                    <p>We specialize in global ocean freight solutions, offering full container load, less than container load, and bulk cargo shipping. With our trusted carrier network and years of expertise, we guarantee smooth operations, reliable schedules, and cost-effective delivery for businesses of all sizes.</p>
-
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section> -->
+            
 
             <section class="bg-color text-light pt-50 pb-50">
                 <div class="container">
@@ -166,7 +125,7 @@
                             <h3 class="mb-0 fs-32 split">Ready to Ship Your Cargo Worldwide?</h3>
                         </div>
                         <div class="col-lg-3 text-lg-end">
-                            <a class="btn-main fx-slide btn-line wow fadeInRight" data-wow-delay=".2s" href="booking.html"><span>Book Shipment</span></a>
+                            <a class="btn-main fx-slide btn-line wow fadeInRight" data-wow-delay=".2s" href="book_delivery.php"><span>Book Shipment</span></a>
                         </div>
                     </div>
                 </div>

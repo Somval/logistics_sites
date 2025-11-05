@@ -11,12 +11,12 @@
                                 <div class="widget">
                                     <h5>Services</h5>
                                     <ul>                                        
-                                        <li><a href="service-single.html">Trucking</a></li>
-                                        <li><a href="service-single.html">Air Freight</a></li>
-                                        <li><a href="service-single.html">Ship Freight</a></li>
-                                        <li><a href="service-single.html">Rail Freight</a></li>
-                                        <li><a href="service-single.html">Warehousing</a></li>
-                                        <li><a href="service-single.html">Customs Brokerage</a></li>
+                                        <li><a href="">Trucking</a></li>
+                                        <li><a href="">Air Freight</a></li>
+                                        <li><a href="">Ship Freight</a></li>
+                                        <li><a href="">Rail Freight</a></li>
+                                        <li><a href="">Warehousing</a></li>
+                                        <li><a href="">Customs Brokerage</a></li>
                                     </ul>
                                 </div>
                             </div>
@@ -37,13 +37,13 @@
                         </div>
 
 
-                        <div class="social-icons mb-sm-30 text-center">
+                        <!-- <div class="social-icons mb-sm-30 text-center">
                             <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
                             <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
                             <a href="#"><i class="fa-brands fa-instagram"></i></a>
                             <a href="#"><i class="fa-brands fa-youtube"></i></a>
                             <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
-                        </div>
+                        </div> -->
                     </div>
 
                     <div class="col-md-6">
@@ -54,7 +54,7 @@
 
                         <div class="widget">
                             <div class="op-5 fs-15">Email</div>
-                            <h3>contact@Naz.com</h3>
+                            <h3>contact@.com</h3>
 
                             <div class="spacer-20"></div>      
 
@@ -121,13 +121,13 @@
             <h5>About Us</h5>
             <p>We are a trusted logistics and cargo solutions provider committed to delivering your goods safely, efficiently, and on time. With years of experience in freight forwarding, warehousing, and international shipping.</p>
 
-            <div class="social-icons">
+            <!-- <div class="social-icons">
                 <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
                 <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
                 <a href="#"><i class="fa-brands fa-instagram"></i></a>
                 <a href="#"><i class="fa-brands fa-youtube"></i></a>
                 <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
-            </div>
+            </div> -->
         </div>
     </div>
     <!-- overlay content end -->
@@ -140,6 +140,7 @@
     <script src="assets/js/swiper.js"></script>
     <script src="assets/js/custom-swiper-1.js"></script>
     <script src="assets/js/custom-marquee.js"></script>
+    <script src="assets/js/script.js"></script>
 
 </body>
 
